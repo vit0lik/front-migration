@@ -8,6 +8,7 @@ BEGIN
             personnel_id bigint NOT NULL,
             shifts_count integer NOT NULL,
             work_hours numeric(18, 2) NOT NULL,
+            salary_amount numeric(18, 2) NOT NULL,
             date_add timestamp NOT NULL DEFAULT now(),
             time_id bigint NOT NULL
         );
@@ -17,6 +18,7 @@ BEGIN
         COMMENT ON TABLE olap.fact_personnel IS 'Факты: персонал';
         COMMENT ON COLUMN olap.fact_personnel.id IS 'Уникальный код';
         COMMENT ON COLUMN olap.fact_personnel.personnel_id IS 'Код сотрудника';
+        COMMENT ON COLUMN olap.fact_personnel.salary_amount IS 'Размер зарплаты';
         COMMENT ON COLUMN olap.fact_personnel.shifts_count IS 'Количество смен';
         COMMENT ON COLUMN olap.fact_personnel.work_hours IS 'Отработанные часы';
         COMMENT ON COLUMN olap.fact_personnel.date_add IS 'Дата вставки';

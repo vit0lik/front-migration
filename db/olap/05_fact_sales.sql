@@ -9,6 +9,7 @@ BEGIN
             category_id bigint NOT NULL,
             personnel_id bigint NOT NULL,
             storage_id bigint NOT NULL,
+            company_id bigint NOT NULL,
             range_id bigint NOT NULL,
             quantity numeric(18, 4) NOT NULL,
             amount numeric(18, 2) NOT NULL,
@@ -24,6 +25,7 @@ BEGIN
         COMMENT ON COLUMN olap.fact_sales.category_id IS 'Код группы номенклатуры';
         COMMENT ON COLUMN olap.fact_sales.personnel_id IS 'Код сотрудника';
         COMMENT ON COLUMN olap.fact_sales.storage_id IS 'Код склада';
+        COMMENT ON COLUMN olap.fact_sales.company_id IS 'Код компании';
         COMMENT ON COLUMN olap.fact_sales.range_id IS 'Код единицы измерения';
         COMMENT ON COLUMN olap.fact_sales.quantity IS 'Количество';
         COMMENT ON COLUMN olap.fact_sales.amount IS 'Сумма';
